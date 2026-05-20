@@ -1,4 +1,4 @@
-## X Platform Trend Intelligence & Content Generation System
+## X Trend Intelligence System
 
 A fully automated pipeline that tracks real-time trends on X (Twitter) across multiple countries, analyzes them with multi-source AI verification, surfaces them in an internal dashboard, and generates game-tailored social media content ideas using a RAG system built on the studio's own Game Design Documents.
 
@@ -175,7 +175,7 @@ Sports trending topics on X (especially football match events) are extremely hig
 | Orchestration | n8n (self-hosted) |
 | Trend source | Trends24 (HTML scraping via HTTP Request) |
 | Trend analysis | Grok (X API) |
-| Content generation | Azure OpenAI GPT-5.2 (primary), Google Gemini Flash (secondary) |
+| Content generation | Azure OpenAI GPT-5.2 (internal Azure deployment name), Google Gemini Flash |
 | RAG / Vector search | PostgreSQL + pgvector |
 | GDD embedding | Google Gemini Embedding v2 |
 | GDD storage | Google Drive (PDF) |
